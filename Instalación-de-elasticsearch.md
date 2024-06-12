@@ -3,7 +3,7 @@ Introdución.....
 1. Conectarte a tu servidor
 
 ```
-ssh wsgi@TUIPAQUI
+ssh USER@IPADDRESS
 ```
 
 2. Conectarte a tu servidor
